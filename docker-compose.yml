@@ -1,0 +1,18 @@
+services:
+  embedder_api:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    container_name: "embedder_api" 
+    restart: unless-stopped 
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1 
+    ports:
+      - "8000:8000"
+    volumes:
+      - hf_models_cache:/root/.cache/torch/sentence_transformers
+
+volumes:
+  hf_models_cache:

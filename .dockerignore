@@ -1,0 +1,19 @@
+# Entornos virtuales
+#.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Git
+.git/
+.gitignore
+
+# IDEs
+.vscode/
+.idea/
+
+# Otros
+README.md
+testing/
